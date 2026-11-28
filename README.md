@@ -182,7 +182,7 @@ The assessment followed these steps:
 | `findings/xss-findings.md` | Reflected and Stored XSS findings |
 | `checklist/secure-coding-checklist.md` | Developer security checklist |
 
-PDF versions of the report and checklist will be available in the `deliverables/` folder.
+PDF versions of the report and checklist are included in the \deliverables/` folder.`
 
 ---
 
