@@ -201,6 +201,20 @@ PDF versions of the report and checklist are included in the \deliverables/` fol
 
 ---
 
+---
+
+## Final Deliverables
+
+### Security Assessment Report
+[Download Security Assessment Report (PDF)](deliverables/security-assessment-report.pdf)
+
+### Secure Coding Checklist
+[Download Secure Coding Checklist (PDF)](deliverables/secure-coding-checklist.pdf)
+
+### Demo Recording
+The screen recording demonstrating the SQL Injection and XSS testing sessions will be added here.
+
+
 ## Conclusion
 
 This project demonstrated three common web application vulnerabilities in an authorized training environment: SQL Injection, Reflected XSS, and Stored XSS.
