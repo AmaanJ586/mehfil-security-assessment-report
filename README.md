@@ -212,7 +212,10 @@ PDF versions of the report and checklist are included in the \deliverables/` fol
 [Download Secure Coding Checklist (PDF)](deliverables/secure-coding-checklist.pdf)
 
 ### Demo Recording
-The screen recording demonstrating the SQL Injection and XSS testing sessions will be added here.
+
+[Watch Security Assessment Demo](demo/mehfil-security-assessment-demo.mp4)
+
+The recording demonstrates the completed SQL Injection, Reflected XSS, and Stored XSS labs, along with the final project deliverables.
 
 
 ## Conclusion
